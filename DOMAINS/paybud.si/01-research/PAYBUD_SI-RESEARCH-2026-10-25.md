@@ -30,7 +30,7 @@ A second `.si` signal worth recording for this domain specifically: **`X402.si` 
 
 | Domain | Status | Evidence |
 |---|---|---|
-| **paybud.ai** | **Ours** (payments family; expires Dec 15 2027; auto-renew ON) | `docs/assets/DOMAIN-MASTER-REGISTER.csv` |
+| **paybud.ai** | **Ours** (payments family; expires Dec 15 2027; auto-renew ON) | `docs/assets/DOMAIN-MASTER-REGISTER_v2_2026-12-14.csv` (re-checked 2026-12-14; v1 was the source at the time of writing) |
 | **paybud.com** | Registered **2011-01-02** at GoDaddy, expires 2027-01-02 — **no HTTP response** (curl 000). Registered, not serving; holder unknown (privacy). | `whois.verisign-grs.com` + HTTP check |
 | paybud.si | Ours (parked, 162.255.119.219) | register + `dig` |
 
@@ -131,7 +131,7 @@ Net: **10 of 67** rows are `.si`-relevant; 5 are Tier A. The rest are excluded o
 ## §7 Sources (literal URLs, fetched 2026-11-03 UTC)
 
 - DNJournal (`.si` editorial + comps incl. `X402.si`/`QA.si` $7,839): <https://www.dnjournal.com/domainsales.htm>
-- WHOIS: `whois.verisign-grs.com` (paybud.com, 2011, GoDaddy); register row for `paybud.ai` in `docs/assets/DOMAIN-MASTER-REGISTER.csv`
+- WHOIS: `whois.verisign-grs.com` (paybud.com, 2011, GoDaddy); register row for `paybud.ai` in `docs/assets/DOMAIN-MASTER-REGISTER_v2_2026-12-14.csv`
 - Live pages checked: <https://causaprima.com> · <https://skyfire.xyz> · <https://natural.co> · <https://eligma.com> · <https://cargox.io> · `nicehash.com` (000) · `paybud.com` (000)
 - Not fetched this pass (carried from family records only): Klarna, Stripe, ReFiBuy, Affirm, Afterpay, Paid, Monid, Visa/Mastercard
 - Comp register: `docs/assets/SI-WAVE-COMP-REGISTER_2026-10-25.csv` · Leads: `DOMAINS/paybud.si/01-research/leads_paybud.si.csv` · Sibling research: `DOMAINS/paybud.ai/01-research/PAYBUD-CROSSFIT_2026-09-21.md`

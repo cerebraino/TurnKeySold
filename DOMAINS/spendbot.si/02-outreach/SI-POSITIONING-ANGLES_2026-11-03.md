@@ -39,7 +39,7 @@
 2. **No claim that OptiBuy is commercialising `spendbot`.** It may be a procurement consultancy that simply holds the name. The message says what WHOIS says, nothing more.
 3. **No named person, no email.** Zero contacts asserted for OptiBuy or Spendbot, Inc. Their own published channels are the only compliant route (`optibuy.pl` returned **403 to us** — recorded, not circumvented; routing is the owner's job, not a bypass).
 4. **No registry-price economics in first touch.** The `~$12 vs ~$90` hook (Hostinger, via TechCrunch — EXTERNAL-UNVERIFIED) is deliberately kept **out** of every snippet: it is a price claim, and the standing rule is pricing-free first touch. Reserve it for an owner-approved second touch, if the owner rules it in.
-5. **Data hygiene:** `yokoy.ai` now serves a product titled **"Perk"** — any reference uses "Perk (formerly Yokoy)". **Causa Prima's funding figure is UNRESOLVED** (homepage "$20 million" 2026-11-03 vs $30M in `docs/PAYQUICK-VERIFICATION-RESULTS_2026-09-21.md`) — **cite neither**, in copy or in briefs.
+5. **Data hygiene:** `yokoy.ai` now serves a product titled **"Perk"** — any reference uses "Perk (formerly Yokoy)". **Causa Prima's funding figure is UNRESOLVED** (homepage "$20 million" 2026-11-03 vs $30M in `DOMAINS/payquick.ai/01-research/PAYQUICK-VERIFICATION-RESULTS_2026-09-21.md`) — **cite neither**, in copy or in briefs.
 
 ## §5 Staged outreach angles — HOLD, NOT SENT
 

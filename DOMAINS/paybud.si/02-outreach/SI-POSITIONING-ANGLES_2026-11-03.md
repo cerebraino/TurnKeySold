@@ -28,7 +28,7 @@
 
 | Fact | Source | Status |
 |---|---|---|
-| `paybud.ai` owned by TurnKeySold, expires 2027-12-15, auto-renew ON | `docs/assets/DOMAIN-MASTER-REGISTER.csv` | VERIFIED |
+| `paybud.ai` owned by TurnKeySold, expires 2027-12-15, auto-renew ON | `docs/assets/DOMAIN-MASTER-REGISTER_v2_2026-12-14.csv` (re-checked 2026-12-14; same values as v1) | VERIFIED |
 | `paybud.com` registered 2011-01-02 (GoDaddy), expires 2027-01-02, no HTTP response (000), holder privacy-masked | `whois.verisign-grs.com` + HTTP check, 2026-11-03 | VERIFIED |
 | QWERTY `s`/`a` adjacency; >44,000 names exist in both `.ai` and `.si` (~22% of all `.si`); some dual names are brand lookalikes held by non-owners | Netcraft, as reported (owner source pack K6/K7) | EXTERNAL-UNVERIFIED — attribute, never assert |
 | `X402.si` + `QA.si` sold as a pair, $7,839 | DNJournal, fetched 2026-11-03 | VERIFIED |

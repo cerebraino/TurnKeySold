@@ -1,5 +1,10 @@
 # Phase 1 Completion Report — Before & After
 
+> **PROPOSAL / DESIGN HISTORY (July 2026) — the layout it describes was never built.** The `_data/`, `_indexes/`
+> and `research/` paths below do not exist in this repo. The actual layout is `DOMAINS/<domain>/01-research` +
+> `02-outreach` (see `REPO_INDEX.md` §2 and `docs/COLD-START-GUIDE_2026-12-14.md` §5). Kept as design history.
+
+
 **Date:** July 2026  
 **Tag:** v0.1-stable  
 **Phase:** Stabilize — Clean & Standardize

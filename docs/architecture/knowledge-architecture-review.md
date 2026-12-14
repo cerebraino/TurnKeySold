@@ -1,5 +1,10 @@
 # TurnKeySold — Knowledge Architecture Review
 
+> **PROPOSAL / DESIGN HISTORY (July 2026) — the layout it describes was never built.** The `_data/`, `_indexes/`
+> and `research/` paths below do not exist in this repo. The actual layout is `DOMAINS/<domain>/01-research` +
+> `02-outreach` (see `REPO_INDEX.md` §2 and `docs/COLD-START-GUIDE_2026-12-14.md` §5). Kept as design history.
+
+
 **Chief Knowledge Architect Assessment**
 Date: July 2026
 Reviewer: agent-lead acting as CKA

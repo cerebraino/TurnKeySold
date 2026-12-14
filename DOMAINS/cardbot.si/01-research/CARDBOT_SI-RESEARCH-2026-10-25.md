@@ -2,7 +2,7 @@
 
 **Date:** 2026-10-25 (board task) · **Evidence fetched:** 2026-11-03 UTC (session clock) · **Researcher:** domain-researcher
 **Scope:** buyer research **only** — no outreach copy, no valuation ladder, no price recommendation. Options-only; the owner sets any ladder.
-**Register facts (docs/assets/DOMAIN-MASTER-REGISTER.csv, main 08e1af1):** Namecheap · Active · expires **Oct 18 2027** · auto-renew **ON** · renewal price TBD (registrar-side, explicitly out of scope for this task).
+**Register facts (`docs/assets/DOMAIN-MASTER-REGISTER_v2_2026-12-14.csv` — re-checked against the 2026-12-14 rebuild; originally read from the v1 `DOMAIN-MASTER-REGISTER.csv` at main 08e1af1, now history):** Namecheap · Active · expires **Oct 18 2027** · auto-renew **ON** · renewal price TBD (registrar-side, explicitly out of scope for this task).
 **Freeze status:** SEND FREEZE untouched — nothing in this document is copy and nothing fires.
 
 ---

@@ -1,5 +1,10 @@
 # TurnKeySold — Portfolio Asset Gap Analysis
 
+> **HISTORICAL SNAPSHOT (2026-08-12) — kept as context.** Coverage counts here describe the 146-folder tree of
+> that date. Current inventory = `docs/assets/DOMAIN-MASTER-REGISTER_v2_2026-12-14.csv` (178 rows); current
+> coverage tracker = `REPO_INDEX.md` §4 + `ASSET_AUDIT_2026-08-14.md`.
+
+
 **Date:** 2026-08-12 · **Audit method:** mechanical scan of DOMAINS/ in cerebraino/TurnKeySold (146 dirs = 145 domains + 1 portfolio folder `coldbeerportfolio`), asset-by-asset per `ASSET_CHECKLIST.md` v1.0. Content-depth verification of flagged items is a follow-up task.
 
 ## 1. Coverage summary

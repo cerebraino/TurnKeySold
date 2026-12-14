@@ -1,5 +1,11 @@
 # TurnKeySold Domains — Inventory Reconciliation (Namecheap export vs asset tree vs backlog)
 
+> **SUPERSEDED by `docs/assets/INVENTORY-RECONCILIATION_v2_2026-12-14.md` (2026-12-14) — kept as history.**
+> The live register is `docs/assets/DOMAIN-MASTER-REGISTER_v2_2026-12-14.csv` (178 rows). The v1 register and the
+> 175-row Namecheap reconciliation described below are the audit trail for how the inventory got here, not a current
+> view of what is owned or what expires when.
+
+
 **Date:** 2026-10-25 · **As-of anchor:** Namecheap CSV export merged to `main` (owner branch `Updated-Namecheap-Domains` → merge commit `3ea86bd`) · **Author:** domain-researcher (task bfbb20e6)
 
 > **Disposition rule:** this document records **situations + options + owner decisions that have been received** — nothing else is assumed. Follow-up 2026-10-25: owner dispositions integrated (§9 decision log) and the master register built (§11).

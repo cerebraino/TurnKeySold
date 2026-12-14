@@ -126,7 +126,7 @@ Only **three** rows carry anything other than the literal string `none published
 
 ## §4 Ownership reconciliation (all 41 domains)
 
-Checked against `docs/assets/DOMAIN-MASTER-REGISTER.csv` (184 rows). **37 of 41 domains reconcile cleanly; 4 do not.**
+Checked against `docs/assets/DOMAIN-MASTER-REGISTER.csv` (184 rows — **the v1 register; since rebuilt 2026-12-14 as `docs/assets/DOMAIN-MASTER-REGISTER_v2_2026-12-14.csv`, 178 rows, see `docs/assets/INVENTORY-RECONCILIATION_v2_2026-12-14.md`**). **37 of 41 domains reconcile cleanly; 4 do not.**
 
 *`days` is the register's own `days-to-expiry` value, computed when the register was built (2026-10-25) — recompute before acting on any renewal date.*
 

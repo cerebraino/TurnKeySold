@@ -1,5 +1,10 @@
 # Asset Completeness Audit — 2026-08-14 (full portfolio, 146 domains)
 
+> **SNAPSHOT — last verified 2026-08-27; portfolio-wide counts here predate the 178-domain register.** Use it for
+> per-asset coverage (A1–B3), not for what is owned or what expires when — that is
+> `docs/assets/DOMAIN-MASTER-REGISTER_v2_2026-12-14.csv`.
+
+
 Audit source: repo main `f7b95fd` (DOMAINS/), cross-checked against shared. Supersedes GAP_ANALYSIS_2026-08-12.md coverage numbers.
 
 ## Coverage table (146 = 145 domains + coldbeerportfolio bundle)

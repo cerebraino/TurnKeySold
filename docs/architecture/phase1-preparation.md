@@ -1,5 +1,10 @@
 # TurnKeySold Phase 1 Preparation — Complete Inventory & Migration Plan
 
+> **PROPOSAL / DESIGN HISTORY (July 2026) — the layout it describes was never built.** The `_data/`, `_indexes/`
+> and `research/` paths below do not exist in this repo. The actual layout is `DOMAINS/<domain>/01-research` +
+> `02-outreach` (see `REPO_INDEX.md` §2 and `docs/COLD-START-GUIDE_2026-12-14.md` §5). Kept as design history.
+
+
 **Prepared for:** Juan L. Aguirre, Founder  
 **Date:** July 2026  
 **Status:** PRE-DECISION — no cleanup has begun  

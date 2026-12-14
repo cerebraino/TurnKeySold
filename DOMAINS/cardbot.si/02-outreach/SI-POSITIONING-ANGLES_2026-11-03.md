@@ -38,7 +38,7 @@
 2. **No claim that `.com` is a competitor.** It is a for-sale lander, which is a market signal, not a rival.
 3. **No urgency.** Nothing expires, nothing is about to be taken by a named party.
 4. **No registry-price economics in first touch** (`~$12 vs ~$90` stays out — pricing-free rule; also EXTERNAL-UNVERIFIED until the owner rules it in for a second touch).
-5. **Data hygiene:** `yokoy.ai` → **"Perk (formerly Yokoy)"**; **Causa Prima funding UNRESOLVED** ("$20 million" homepage vs $30M in `docs/PAYQUICK-VERIFICATION-RESULTS_2026-09-21.md`) — **cite neither**.
+5. **Data hygiene:** `yokoy.ai` → **"Perk (formerly Yokoy)"**; **Causa Prima funding UNRESOLVED** ("$20 million" homepage vs $30M in `DOMAINS/payquick.ai/01-research/PAYQUICK-VERIFICATION-RESULTS_2026-09-21.md`) — **cite neither**.
 6. **`Lithic` / `Highnote` funding figures** are verified in the PR #98 ledger, not in this wave's research doc — if used in copy, cite the PR #98 record, not the `.si` doc.
 
 ## §5 Staged outreach angles — HOLD, NOT SENT

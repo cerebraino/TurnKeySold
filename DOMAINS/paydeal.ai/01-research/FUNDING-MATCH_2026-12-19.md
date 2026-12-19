@@ -6,3 +6,8 @@
 - **Helcim** — $53M Series C, 2026-08-27. HEADLINE-ONLY.
 
 Fit hypothesis only. SEND FREEZE intact.
+
+## Wave 2 (listed-buyer sweep, 2026-12-19)
+- **Payhawk** (wave-1 segment hit for paydeal.ai) is now confirmed an existing LISTED buyer for spendbot.si — the stronger pairing (see FUNDING-MATCH-RANKING wave-2 row 2).
+- **Causa Prima** $20M seed 2026-10-13, **Monid** $7.7M seed 2026-10-06 — sub-threshold, noted.
+- SEND FREEZE intact.

@@ -469,6 +469,7 @@ Sources for copy: `brief_*.md` (positioning/angle), `micro-messages_*.md` (short
 | Asset | Path | Notes |
 |---|---|---|
 | Funding-match ranking (ranked md) | `docs/assets/FUNDING-MATCH-RANKING_2026-12-19.md` | >$30M rounds 2026-08-20→2026-12-19 matched to sellable portfolio segments; 20 ranked rows + secondary; provenance status per row |
+| 2026-12-19 | Funding-match WAVE 2 — listed-buyer funding sweep: 272 distinct listed buyers across payments family (67), payauto.ai (19), payquick.ai (18), muyguay.com (17 companies), weputt.com (47), fotoprueba.com (40), chiut.com (18), 5×.si (78), proofie.org (40, recorded not ranked); 4 in-window hits (Ramp $3B→payauto.ai, Payhawk $280M→spendbot.si, Fragment $56M→payquick.ai, Veridas €65M merger→fotoprueba.com) + Clay carry; merged into FUNDING-MATCH-RANKING_2026-12-19.md + funding-match_2026-12-19.csv (wave=2 rows, re-ranked) | PR (wave 2) |
 | Funding-match CSV | `docs/assets/funding-match_2026-12-19.csv` | one row per company-domain match, owner-specified fields |
 | Per-domain funding notes | `DOMAINS/<domain>/01-research/FUNDING-MATCH_2026-12-19.md` | top-10 domains only |
 

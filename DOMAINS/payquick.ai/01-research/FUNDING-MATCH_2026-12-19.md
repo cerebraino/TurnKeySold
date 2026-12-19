@@ -6,3 +6,7 @@
 - **Karta** — $50M Series B, 2026-12-09. PAGE-FETCHED: https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/
 
 Fit hypothesis only. SEND FREEZE intact.
+
+## Wave 2 (listed-buyer sweep, 2026-12-19)
+- **Fragment** — LISTED BUYER (Tier 1 — highest-fit), **$56M Series A, 2026-10-28** (8VC / General Catalyst / A*; after $12M on 2026-10-14). HEADLINE-ONLY (Google News RSS; techfundingnews.com article 403 on direct fetch). TOP MATCH for payquick.ai.
+- SEND FREEZE intact.
